@@ -74,11 +74,29 @@
 
 ---
 
-## Sites en ligne
+## Visite animée des sites
 
 <div align="center">
 
-Applications publiées, accessibles directement.
+Aperçu animé de quelques réalisations publiées. La sélection ci-dessous ne représente qu’une partie des projets.
+
+<a href="./assets/media/sites-reel.mp4">
+  <img src="./assets/media/sites-reel.gif" alt="Visite animée des sites hébergés" width="92%" />
+</a>
+
+<p>
+  <a href="./assets/media/sites-reel.mp4">Ouvrir la vidéo MP4</a>
+</p>
+
+</div>
+
+---
+
+## Sites hébergés
+
+<div align="center">
+
+Quelques exemples. Chaque carte ouvre le site correspondant. D’autres projets sont disponibles sur le portfolio.
 
 </div>
 
@@ -86,11 +104,19 @@ Applications publiées, accessibles directement.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://chnitimedamin-portfolio.vercel.app">
+  <img src="./assets/cards/portfolio-pro.jpg" alt="Portfolio principal" width="100%" />
+</a>
+
 **Portfolio principal**  
 [chnitimedamin-portfolio.vercel.app](https://chnitimedamin-portfolio.vercel.app)
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://chniti-med-amin-portfolio.vercel.app">
+  <img src="./assets/cards/portfolio-classic.jpg" alt="Portfolio classique" width="100%" />
+</a>
 
 **Portfolio classique**  
 [chniti-med-amin-portfolio.vercel.app](https://chniti-med-amin-portfolio.vercel.app)
@@ -100,11 +126,19 @@ Applications publiées, accessibles directement.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://esprithub-journal.onrender.com">
+  <img src="./assets/cards/journal.jpg" alt="Journal EspritHub" width="100%" />
+</a>
+
 **Journal EspritHub**  
 [esprithub-journal.onrender.com](https://esprithub-journal.onrender.com)
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://p-ifullstack-js-4-twin-6-2026-espri.vercel.app">
+  <img src="./assets/cards/maghrebia.jpg" alt="SkillUpTn Maghrebia" width="100%" />
+</a>
 
 **SkillUpTn / Maghrebia**  
 [p-ifullstack-js-4-twin-6-2026-espri.vercel.app](https://p-ifullstack-js-4-twin-6-2026-espri.vercel.app)
@@ -114,32 +148,19 @@ Applications publiées, accessibles directement.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://learn-yourself-ramingo.vercel.app">
+  <img src="./assets/cards/ramingo.jpg" alt="RaminGo" width="100%" />
+</a>
+
 **RaminGo**  
 [learn-yourself-ramingo.vercel.app](https://learn-yourself-ramingo.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
-**Invitation de mariage**  
-[hamza-yosser-wedding-invitation.vercel.app](https://hamza-yosser-wedding-invitation.vercel.app)
+**Plusieurs projets**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Module Angular 18**  
-[event-hub-one-alpha.vercel.app](https://event-hub-one-alpha.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-**Autres sites**
-- [LingoLand](https://lingo-land-rust.vercel.app)
-- [Ata3alem](https://alemni-app.vercel.app)
-- [EspritHub](https://esprit-hub.vercel.app)
-- [EspritHub 1](https://esprithub1.vercel.app)
-- [CV PDF](https://chnitimedamin-portfolio.vercel.app/assets/Med%20Amin%20Chniti%20-%20cv%20(1).pdf)
+Ces cartes présentent quelques exemples seulement. D’autres réalisations sont disponibles sur le [portfolio](https://chnitimedamin-portfolio.vercel.app).
 
 </td>
 </tr>
