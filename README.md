@@ -1,30 +1,33 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Chniti Med Amin — Full Stack, DevOps, IA" width="100%" />
+<img src="./assets/banner.svg" alt="Chniti Med Amin — photo, Full Stack, DevOps, IA" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=780&amp;lines=Full+Stack+%C2%B7+DevOps+%C2%B7+IA+%26+Machine+Learning;Du+code+propre%2C+des+architectures+robustes;React+%C2%B7+NestJS+%C2%B7+Spring+Boot+%C2%B7+Python;Docker+%C2%B7+Kubernetes+%C2%B7+CI%2FCD+%C2%B7+Observabilit%C3%A9;Disponible+%E2%80%94+Open+to+opportunities" alt="Typing intro" />
+<img src="./assets/avatar.jpg" alt="Photo de profil de Chniti Med Amin" width="132" height="132" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=700&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=820&amp;lines=Full+Stack+%C2%B7+DevOps+%C2%B7+IA;Portfolio+%C2%B7+Journal+EspritHub+%C2%B7+SkillUpTn;React+%C2%B7+NestJS+%C2%B7+Spring+Boot+%C2%B7+Python;Docker+%C2%B7+Kubernetes+%C2%B7+CI%2FCD;Disponible+%E2%80%94+Open+to+opportunities" alt="Intro animée" />
+
+<br/>
+
+<img src="./assets/marquee.svg" alt="Bandeau animé des sites et de la stack" width="100%" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=medamin87737&amp;label=PROFILE+VIEWS&amp;color=2dd4bf&amp;style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Tunis-Tunisie-0f766e?style=for-the-badge" alt="Tunis" />
   <img src="https://img.shields.io/badge/ESPRIT-Ing%C3%A9nieur-0ea5e9?style=for-the-badge" alt="ESPRIT" />
-  <img src="https://img.shields.io/badge/Open%20to%20work-22c55e?style=for-the-badge" alt="Open to opportunities" />
+  <img src="https://img.shields.io/badge/Open%20to%20work-22c55e?style=for-the-badge" alt="Open to work" />
 </p>
 
 <p>
-  <a href="https://chniti-med-amin-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&amp;logo=vercel&amp;logoColor=2dd4bf" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/med-amin-chniti-08a3562a2">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:med.amin.chniti@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" />
-  </a>
-  <a href="mailto:Medamin.Chniti@esprit.tn">
-    <img src="https://img.shields.io/badge/ESPRIT%20Mail-0f766e?style=for-the-badge&amp;logo=microsoftoutlook&amp;logoColor=white" alt="ESPRIT mail" />
-  </a>
+  <a href="https://chnitimedamin-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&amp;logo=vercel&amp;logoColor=2dd4bf" alt="Portfolio" /></a>
+  <a href="https://chnitimedamin-portfolio.vercel.app/assets/Med%20Amin%20Chniti%20-%20cv%20(1).pdf"><img src="https://img.shields.io/badge/CV-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/med-amin-chniti-08a3562a2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.facebook.com/amin.ch.73744"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/amiin_ch_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:med.amin.chniti@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
 </p>
 
 </div>
@@ -35,8 +38,7 @@
 
 <div align="center">
 
-Ingénieur informatique diplômé d’**ESPRIT**, développeur passionné qui aime profondément le développement et l’informatique.  
-Je conçois des solutions **Full Stack**, **DevOps** et **IA** : du code propre, des architectures robustes, des systèmes qui tiennent en production.
+<img src="./assets/about.svg" alt="Carte à propos animée" width="100%" />
 
 </div>
 
@@ -47,28 +49,147 @@ Je conçois des solutions **Full Stack**, **DevOps** et **IA** : du code propre,
 <td width="50%" valign="top">
 
 **Parcours**
-- Ingénieur Informatique — ESPRIT
+- Diplôme National d'Ingénieur en Génie Logiciel — ESPRIT
 - Licence systèmes embarqués — ISET Sousse
 - Baccalauréat Technique
 
 **Focus**
-- Full Stack · DevOps · IA &amp; Machine Learning
-- Architectures robustes et solutions intelligentes
-- Travail d’équipe, intégrité, collaboration
+- Full Stack · DevOps · IA
+- Systèmes cloud-native et architectures robustes
+- Travail d’équipe et intégrité
 
 </td>
 <td width="50%" valign="top">
 
 **En ce moment**
-- Disponible pour opportunités full-time, freelance ou collaborations
-- Portfolio : [chniti-med-amin-portfolio.vercel.app](https://chniti-med-amin-portfolio.vercel.app)
+- Disponible pour stage, emploi, freelance ou collaboration
+- Portfolio : [chnitimedamin-portfolio.vercel.app](https://chnitimedamin-portfolio.vercel.app)
 
 **Vie associative**
 - Président — Aero ESPRIT Club
 - Vice-Président — Club Hermès, ISET Sousse
 
 **Langues**
-- Arabe · Français B2 · Anglais B2+
+- Arabe · Français · Anglais
+
+</td>
+</tr>
+</table>
+
+---
+
+## Visite animée des sites
+
+<div align="center">
+
+La vidéo ci-dessous enchaîne les aperçus des sites hébergés. Le GIF se lance tout seul sur GitHub.
+
+<a href="./assets/media/sites-reel.mp4">
+  <img src="./assets/media/sites-reel.gif" alt="Visite animée des sites hébergés" width="92%" />
+</a>
+
+<p>
+  <a href="./assets/media/sites-reel.mp4">Ouvrir la vidéo MP4</a>
+</p>
+
+</div>
+
+---
+
+## Sites hébergés
+
+<div align="center">
+
+Chaque carte ouvre le site en ligne.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://chnitimedamin-portfolio.vercel.app">
+  <img src="./assets/cards/portfolio-pro.jpg" alt="Portfolio principal" width="100%" />
+</a>
+
+**Portfolio principal**  
+[chnitimedamin-portfolio.vercel.app](https://chnitimedamin-portfolio.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://chniti-med-amin-portfolio.vercel.app">
+  <img src="./assets/cards/portfolio-classic.jpg" alt="Portfolio classique" width="100%" />
+</a>
+
+**Portfolio classique**  
+[chniti-med-amin-portfolio.vercel.app](https://chniti-med-amin-portfolio.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://esprithub-journal.onrender.com">
+  <img src="./assets/cards/journal.jpg" alt="Journal EspritHub" width="100%" />
+</a>
+
+**Journal EspritHub**  
+[esprithub-journal.onrender.com](https://esprithub-journal.onrender.com)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://p-ifullstack-js-4-twin-6-2026-espri.vercel.app">
+  <img src="./assets/cards/maghrebia.jpg" alt="SkillUpTn Maghrebia" width="100%" />
+</a>
+
+**SkillUpTn / Maghrebia**  
+[p-ifullstack-js-4-twin-6-2026-espri.vercel.app](https://p-ifullstack-js-4-twin-6-2026-espri.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://learn-yourself-ramingo.vercel.app">
+  <img src="./assets/cards/ramingo.jpg" alt="RaminGo" width="100%" />
+</a>
+
+**RaminGo**  
+[learn-yourself-ramingo.vercel.app](https://learn-yourself-ramingo.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://hamza-yosser-wedding-invitation.vercel.app">
+  <img src="./assets/cards/wedding.jpg" alt="Invitation mariage" width="100%" />
+</a>
+
+**Invitation de mariage**  
+[hamza-yosser-wedding-invitation.vercel.app](https://hamza-yosser-wedding-invitation.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://event-hub-one-alpha.vercel.app">
+  <img src="./assets/cards/angular.jpg" alt="Module Angular 18" width="100%" />
+</a>
+
+**Module Angular 18**  
+[event-hub-one-alpha.vercel.app](https://event-hub-one-alpha.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+**Autres sites en ligne**
+- [LingoLand](https://lingo-land-rust.vercel.app)
+- [Ata3alem](https://alemni-app.vercel.app)
+- [EspritHub](https://esprit-hub.vercel.app)
+- [EspritHub 1](https://esprithub1.vercel.app)
+- [CV PDF](https://chnitimedamin-portfolio.vercel.app/assets/Med%20Amin%20Chniti%20-%20cv%20(1).pdf)
 
 </td>
 </tr>
@@ -100,107 +221,6 @@ Je conçois des solutions **Full Stack**, **DevOps** et **IA** : du code propre,
 
 ---
 
-## Projets sélectionnés
-
-<div align="center">
-
-Les dépôts ci-dessous reprennent le travail déjà publié sur GitHub et le portfolio.
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### SkillUpTn
-Plateforme RH qui recommande des activités de formation selon les compétences et l’historique. Rôles admin, HR, manager et employee. Projet d’équipe ESPRIT 4TWIN6, 2026.
-
-`NestJS` · `React` · `MongoDB` · `FastAPI` · `Kubernetes` · `Grafana`
-
-[Code](https://github.com/medamin87737/-PIfullstackJS-4TWIN6-2026-EspritHub) · [Demo](https://p-ifullstack-js-4-twin-6-2026-espri.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### NutriTrace
-Plateforme de traçabilité alimentaire, du producteur au consommateur : catalogue, lots, analyses, certifications et empreinte carbone. Projet d’équipe ESPRIT 5TWIN6.
-
-`Laravel` · `PHP` · `MySQL` · `Docker` · `Jenkins`
-
-[Code](https://github.com/medamin87737/Esprit_5Twin6_EspritHub)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### EspritHub Journal
-Journal personnel Django : comptes, back-office, entrées, notes vocales, résumés, illustrations, photos et météo. Projet de groupe 5TWIN6.
-
-`Python` · `Django` · `MongoDB`
-
-[Code](https://github.com/medamin87737/JournalProject_EspritHub_5Twin6_Django)
-
-</td>
-<td width="50%" valign="top">
-
-### MsFinaleIntegrationEsprit
-Dépôt Java / TypeScript avec Docker, issu du projet d’intégration ESPRIT.
-
-`Java` · `TypeScript` · `Docker`
-
-[Code](https://github.com/medamin87737/MsFinaleIntegrationEsprit)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### FindmeApplication
-Application TypeScript, interface SCSS / HTML, modules Python et Docker.
-
-`TypeScript` · `SCSS` · `Python` · `Docker`
-
-[Code](https://github.com/medamin87737/FindmeApplication)
-
-</td>
-<td width="50%" valign="top">
-
-### project-wedding
-Application TypeScript publiée sur Vercel.
-
-`TypeScript` · `CSS`
-
-[Code](https://github.com/medamin87737/project-wedding) · [Demo](https://project-wedding-vert.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### EventMatch-Project
-Dépôt Java avec modules Python.
-
-`Java` · `Python`
-
-[Code](https://github.com/medamin87737/EventMatch-Project)
-
-</td>
-<td width="50%" valign="top">
-
-### Portfolio
-Site personnel : parcours, stack, projets, clubs et contact.
-
-`HTML` · `Vercel`
-
-[Code](https://github.com/medamin87737/ChnitiMedAmin-Portfolio) · [Site](https://chniti-med-amin-portfolio.vercel.app)
-
-</td>
-</tr>
-</table>
-
----
-
 ## GitHub stats
 
 <div align="center">
@@ -216,13 +236,7 @@ Site personnel : parcours, stack, projets, clubs et contact.
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=medamin87737&amp;theme=github_dark" alt="Profile details" width="96%" />
 
-</div>
-
----
-
-## Contributions
-
-<div align="center">
+<br/><br/>
 
 <img src="https://ghchart.rshah.org/2dd4bf/medamin87737" alt="Contribution chart" width="96%" />
 
@@ -234,10 +248,10 @@ Site personnel : parcours, stack, projets, clubs et contact.
 
 ### Travaillons ensemble
 
-Disponible pour des opportunités full-time, missions freelance ou collaborations sur des projets innovants.
+Disponible pour des opportunités, un stage, une mission freelance ou une collaboration.
 
 <p>
-  <a href="https://chniti-med-amin-portfolio.vercel.app">Portfolio</a>
+  <a href="https://chnitimedamin-portfolio.vercel.app">Portfolio</a>
   ·
   <a href="https://www.linkedin.com/in/med-amin-chniti-08a3562a2">LinkedIn</a>
   ·

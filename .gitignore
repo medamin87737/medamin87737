@@ -1,3 +1,15 @@
 .DS_Store
 Thumbs.db
 _preview.html
+.chrome-shot/
+.chrome-cdp/
+_collect_sites.py
+_scan_hosts.py
+_shots.ps1
+_decode_shot.py
+_capture.mjs
+_build_media.py
+assets/sites/
+assets/media/frames/
+assets/media/frames.txt
+assets/_avatar_circle.png

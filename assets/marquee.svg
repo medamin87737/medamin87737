@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" role="img" aria-label="Sites et stack">
+  <rect width="1200" height="54" rx="16" fill="#0b1c24" stroke="#1f4b52"/>
+  <clipPath id="clip"><rect x="12" y="8" width="1176" height="38" rx="10"/></clipPath>
+  <g clip-path="url(#clip)">
+    <text y="35" fill="#5eead4" font-family="Consolas, Segoe UI, monospace" font-size="18" font-weight="700">
+      <animate attributeName="x" from="0" to="-980" dur="16s" repeatCount="indefinite"/>
+         PORTFOLIO   ·   JOURNAL ESPRITHUB   ·   SKILLUPTN   ·   RAMINGO   ·   LINGOLAND   ·   ATA3ALEM   ·   ESPRITHUB   ·   FULL STACK   ·   DEVOPS   ·   IA   ·      PORTFOLIO   ·   JOURNAL ESPRITHUB   ·   SKILLUPTN   ·   RAMINGO   ·   LINGOLAND   ·   ATA3ALEM   ·   ESPRITHUB   ·   FULL STACK   ·   DEVOPS   ·   IA   ·   
+    </text>
+  </g>
+</svg>
