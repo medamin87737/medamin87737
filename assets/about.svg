@@ -5,13 +5,13 @@
   </rect>
   <text x="40" y="48" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="2">A PROPOS</text>
   <text x="40" y="92" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Ingénieur logiciel · Full Stack · DevOps · IA</text>
-  <text x="40" y="132" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="18">Étudiant ingénieur à ESPRIT, basé à Tunis. Je construis des systèmes full stack,</text>
-  <text x="40" y="160" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="18">cloud-native et IA : architecture, déploiement et intégration intelligente.</text>
+  <text x="40" y="132" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="18">Basé à Tunis, je construis des systèmes full stack, cloud-native et IA :</text>
+  <text x="40" y="160" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="18">architecture, déploiement et intégration intelligente.</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="16">
     <rect x="40" y="190" width="250" height="54" rx="14" fill="#10232c" stroke="#2dd4bf"/>
-    <text x="58" y="223" fill="#99f6e4">ESPRIT · Génie logiciel</text>
+    <text x="58" y="223" fill="#99f6e4">Full Stack · DevOps</text>
     <rect x="308" y="190" width="250" height="54" rx="14" fill="#10232c" stroke="#38bdf8"/>
-    <text x="326" y="223" fill="#bae6fd">ISET Sousse · Embarqué</text>
+    <text x="326" y="223" fill="#bae6fd">Cloud-native · IA</text>
     <rect x="576" y="190" width="250" height="54" rx="14" fill="#10232c" stroke="#818cf8"/>
     <text x="594" y="223" fill="#c7d2fe">Disponible · Open to work</text>
     <rect x="844" y="190" width="310" height="54" rx="14" fill="#10232c" stroke="#2dd4bf"/>

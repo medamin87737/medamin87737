@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Chniti Med Amin — photo, Full Stack, DevOps, IA" width="100%" />
-
-<br/>
-
-<img src="./assets/avatar.jpg" alt="Photo de profil de Chniti Med Amin" width="132" height="132" />
+<img src="./assets/banner.svg" alt="Chniti Med Amin — Full Stack, DevOps, IA" width="100%" />
 
 <br/>
 
@@ -78,29 +74,11 @@
 
 ---
 
-## Visite animée des sites
+## Sites en ligne
 
 <div align="center">
 
-La vidéo ci-dessous enchaîne les aperçus des sites hébergés. Le GIF se lance tout seul sur GitHub.
-
-<a href="./assets/media/sites-reel.mp4">
-  <img src="./assets/media/sites-reel.gif" alt="Visite animée des sites hébergés" width="92%" />
-</a>
-
-<p>
-  <a href="./assets/media/sites-reel.mp4">Ouvrir la vidéo MP4</a>
-</p>
-
-</div>
-
----
-
-## Sites hébergés
-
-<div align="center">
-
-Chaque carte ouvre le site en ligne.
+Applications publiées, accessibles directement.
 
 </div>
 
@@ -108,19 +86,11 @@ Chaque carte ouvre le site en ligne.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://chnitimedamin-portfolio.vercel.app">
-  <img src="./assets/cards/portfolio-pro.jpg" alt="Portfolio principal" width="100%" />
-</a>
-
 **Portfolio principal**  
 [chnitimedamin-portfolio.vercel.app](https://chnitimedamin-portfolio.vercel.app)
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://chniti-med-amin-portfolio.vercel.app">
-  <img src="./assets/cards/portfolio-classic.jpg" alt="Portfolio classique" width="100%" />
-</a>
 
 **Portfolio classique**  
 [chniti-med-amin-portfolio.vercel.app](https://chniti-med-amin-portfolio.vercel.app)
@@ -130,19 +100,11 @@ Chaque carte ouvre le site en ligne.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://esprithub-journal.onrender.com">
-  <img src="./assets/cards/journal.jpg" alt="Journal EspritHub" width="100%" />
-</a>
-
 **Journal EspritHub**  
 [esprithub-journal.onrender.com](https://esprithub-journal.onrender.com)
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://p-ifullstack-js-4-twin-6-2026-espri.vercel.app">
-  <img src="./assets/cards/maghrebia.jpg" alt="SkillUpTn Maghrebia" width="100%" />
-</a>
 
 **SkillUpTn / Maghrebia**  
 [p-ifullstack-js-4-twin-6-2026-espri.vercel.app](https://p-ifullstack-js-4-twin-6-2026-espri.vercel.app)
@@ -152,19 +114,11 @@ Chaque carte ouvre le site en ligne.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://learn-yourself-ramingo.vercel.app">
-  <img src="./assets/cards/ramingo.jpg" alt="RaminGo" width="100%" />
-</a>
-
 **RaminGo**  
 [learn-yourself-ramingo.vercel.app](https://learn-yourself-ramingo.vercel.app)
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://hamza-yosser-wedding-invitation.vercel.app">
-  <img src="./assets/cards/wedding.jpg" alt="Invitation mariage" width="100%" />
-</a>
 
 **Invitation de mariage**  
 [hamza-yosser-wedding-invitation.vercel.app](https://hamza-yosser-wedding-invitation.vercel.app)
@@ -174,17 +128,13 @@ Chaque carte ouvre le site en ligne.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://event-hub-one-alpha.vercel.app">
-  <img src="./assets/cards/angular.jpg" alt="Module Angular 18" width="100%" />
-</a>
-
 **Module Angular 18**  
 [event-hub-one-alpha.vercel.app](https://event-hub-one-alpha.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
-**Autres sites en ligne**
+**Autres sites**
 - [LingoLand](https://lingo-land-rust.vercel.app)
 - [Ata3alem](https://alemni-app.vercel.app)
 - [EspritHub](https://esprit-hub.vercel.app)
